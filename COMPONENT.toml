@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-pywebview"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "pywebview lightweight Python webview wrapper"
+
+[contract]
+provides = ["pywebview"]
+depends_on = ["SigmaOS-system"]
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test --offline"

@@ -1,0 +1,14 @@
+[package]
+name = "sigmaos-pywebview"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "SigmaOS pywebview lightweight Python webview wrapper"
+
+[lib]
+name = "sigmaos_pywebview"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sigmaos-pywebview"
+path = "src/main.rs"

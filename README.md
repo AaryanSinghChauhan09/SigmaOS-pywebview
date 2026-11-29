@@ -13,3 +13,12 @@ pywebview lightweight Python webview wrapper for SigmaOS
 - Structured error handling via `thiserror`
 - Deterministic Arrange-Act-Assert unit tests
 - Environment-variable configuration only (no hardcoded credentials)
+
+## Commands
+
+```sh
+sigmaos-pywebview info                        runtime/binding detection
+sigmaos-pywebview env                         environment exports
+sigmaos-pywebview run <script.py> [args...]   run a script with the runtime
+sigmaos-pywebview check <module>              check a Python module import
+```
