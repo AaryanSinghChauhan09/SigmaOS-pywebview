@@ -24,7 +24,11 @@ impl PywebviewRuntime {
 
     /// Render exports as KEY=VALUE lines.
     pub fn render_env(&self) -> String {
-        self.env_exports().iter().map(|(k, v)| format!("{k}={v}")).collect::<Vec<_>>().join("\n")
+        self.env_exports()
+            .iter()
+            .map(|(k, v)| format!("{k}={v}"))
+            .collect::<Vec<_>>()
+            .join("\n")
     }
 }
 
@@ -35,8 +39,14 @@ mod tests {
     #[test]
     fn test_usable_requires_runtime_and_binding_aaa() {
         // Arrange
-        let ok = PywebviewRuntime { runtime_present: true, bindings: vec!["x".into()] };
-        let no_rt = PywebviewRuntime { runtime_present: false, bindings: vec!["x".into()] };
+        let ok = PywebviewRuntime {
+            runtime_present: true,
+            bindings: vec!["x".into()],
+        };
+        let no_rt = PywebviewRuntime {
+            runtime_present: false,
+            bindings: vec!["x".into()],
+        };
         // Act & Assert
         assert!(ok.is_usable());
         assert!(!no_rt.is_usable());
@@ -45,7 +55,10 @@ mod tests {
     #[test]
     fn test_no_bindings_not_usable_aaa() {
         // Arrange
-        let rt = PywebviewRuntime { runtime_present: true, bindings: vec![] };
+        let rt = PywebviewRuntime {
+            runtime_present: true,
+            bindings: vec![],
+        };
         // Act & Assert
         assert!(!rt.is_usable());
     }
@@ -77,7 +90,10 @@ mod tests {
     #[test]
     fn test_runtime_present_false() {
         // Arrange
-        let rt = PywebviewRuntime { runtime_present: false, bindings: vec!["webview".into()] };
+        let rt = PywebviewRuntime {
+            runtime_present: false,
+            bindings: vec!["webview".into()],
+        };
 
         // Act & Assert
         assert!(!rt.is_usable());
