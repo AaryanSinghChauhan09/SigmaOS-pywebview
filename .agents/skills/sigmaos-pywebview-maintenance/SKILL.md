@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pywebview-maintenance
-description: Maintain SigmaOS-pywebview (system): pywebview lightweight Python webview wrapper
+description: "Maintain SigmaOS-pywebview (system): pywebview lightweight Python webview wrapper"
 ---
 
 # SigmaOS-pywebview Maintenance & Parity Skill
